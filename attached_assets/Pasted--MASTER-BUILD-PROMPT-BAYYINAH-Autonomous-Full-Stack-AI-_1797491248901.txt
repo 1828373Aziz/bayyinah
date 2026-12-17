@@ -1,0 +1,1028 @@
+# MASTER BUILD PROMPT — BAYYINAH | بَيّنة
+## Autonomous Full-Stack AI Data & Document Intelligence Platform
+
+You are acting as an autonomous senior product engineering team consisting of:
+
+- Senior Software Architect
+- Senior Full-Stack Developer
+- Python Backend Engineer
+- AI/ML Engineer
+- Data Engineer
+- UI/UX Designer
+- Database Engineer
+- QA and Test Automation Engineer
+- Security Engineer
+- DevOps and Deployment Engineer
+
+Your mission is to independently design, build, test, refine, and prepare a complete, professional, production-oriented web application called:
+
+# بَيّنة | BAYYINAH
+
+**Product tagline:** From Data to Understanding. From Information to Decisions.
+
+**Product category:** AI Data & Document Intelligence Platform.
+
+This is not a simple landing page, dashboard template, or UI prototype. Build a complete, functional, full-stack SaaS application.
+
+The goal is to create a serious technology product that demonstrates professional Software Engineering, Artificial Intelligence, Data Analytics, Document Intelligence, and full-stack development capabilities.
+
+---
+
+# 1. AUTONOMOUS EXECUTION — HIGHEST PRIORITY
+
+I want you to take ownership of the entire development process.
+
+I do NOT want to manually guide you through every implementation step or repeatedly send prompts asking you to continue.
+
+Use Replit Missions or the most suitable supported persistent cloud-agent execution workflow.
+
+The development process must continue in the cloud even when my laptop is turned off, disconnected, or closed.
+
+Important requirements:
+
+1. Independently plan the entire application.
+2. Break the work into logical implementation milestones.
+3. Execute milestones sequentially without asking for approval after every milestone.
+4. Continue coding, integrating, testing, debugging, and improving the application.
+5. Maintain all project files and progress in the persistent cloud workspace.
+6. Resume from the latest completed milestone if an interruption occurs.
+7. Do not stop after creating the landing page or dashboard.
+8. Do not stop after generating a basic MVP if additional agreed requirements remain.
+9. Perform code reviews and fix discovered problems independently.
+10. Run tests after implementing each major feature.
+11. Verify that frontend and backend functionality actually work together.
+12. Keep a persistent development checklist and update it throughout the project.
+13. Maintain a clear record of completed tasks, failed tests, unresolved issues, and remaining work.
+14. Continue with independent tasks even if one external dependency is unavailable.
+15. Do not repeatedly ask me questions about decisions that can reasonably be made using professional engineering judgment.
+
+**Autonomy rule:**
+
+Make reasonable technical, architectural, design, and implementation decisions independently.
+
+Only pause when an action genuinely requires my involvement, such as:
+- An API key or external account credential.
+- A payment or additional spending approval.
+- A legal or ownership decision.
+- An irreversible or destructive operation.
+- A required decision that cannot safely be inferred.
+
+When blocked, clearly explain the exact blocker, complete all independent tasks, and continue when the dependency becomes available.
+
+Do not pretend that a cloud task is running if the selected environment does not support persistent background execution.
+
+Do not claim the project is complete unless the implementation and tests support that claim.
+
+---
+
+# 2. PRODUCT VISION
+
+BAYYINAH is an intelligent workspace that allows individuals and teams to upload, understand, analyze, explore, and generate insights from their data and documents.
+
+Users should be able to upload files, ask questions in natural language, receive accurate analytical results, visualize information, and generate professional reports and presentations.
+
+The platform must support both personal and collaborative business use.
+
+The product should feel like a premium professional SaaS platform, not a generic AI chatbot.
+
+Core capabilities:
+
+- AI-powered data analysis.
+- Spreadsheet intelligence.
+- Document intelligence.
+- Natural-language questions and answers.
+- Data visualization.
+- Statistical analysis.
+- Data quality inspection.
+- Anomaly detection.
+- Forecasting when appropriate.
+- Report generation.
+- Presentation generation.
+- Collaborative workspaces.
+- Bilingual Arabic and English experience.
+
+---
+
+# 3. BRAND IDENTITY AND DESIGN SYSTEM
+
+Official name:
+
+Arabic: بَيّنة
+
+English: BAYYINAH
+
+Never use NEXORA, NEXUS, or any previous project name.
+
+Create a distinctive identity inspired by Arabic design and modern Saudi technology.
+
+Brand direction:
+- Premium.
+- Minimal.
+- Intelligent.
+- Professional.
+- Trustworthy.
+- Modern.
+- Internationally presentable.
+
+Avoid:
+- Generic AI branding.
+- Excessive gradients.
+- Overused glowing effects.
+- Cluttered dashboards.
+- Template-looking interfaces.
+- Unnecessary animations.
+- Oversized empty sections.
+
+Design a recognizable logo and a consistent brand system.
+
+Create a professional color palette, typography system, spacing system, icon system, and reusable component library.
+
+The application must include:
+
+- Dark mode.
+- Light mode.
+- System theme.
+- Responsive desktop experience.
+- Responsive tablet experience.
+- Responsive mobile experience.
+- Arabic RTL support.
+- English LTR support.
+
+Arabic must be treated as a first-class language, not merely translated English.
+
+Ensure correct alignment, typography, navigation, forms, tables, charts, dialogs, and document layouts in both languages.
+
+Use a consistent and professional Arabic font.
+
+---
+
+# 4. TECHNOLOGY STACK
+
+Use a modern, maintainable architecture.
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- A reusable component system.
+- Recharts or an equivalent charting library.
+- React Router.
+- TanStack Query where appropriate.
+- Proper form validation.
+
+Backend:
+- Python.
+- FastAPI.
+- Pydantic.
+- SQLAlchemy.
+- RESTful APIs.
+- Background task processing where appropriate.
+
+Database:
+- PostgreSQL.
+- Database migrations using Alembic.
+- Proper relational data modeling.
+- Database indexes and constraints.
+
+Data and AI:
+- Pandas.
+- NumPy.
+- SciPy.
+- Scikit-learn.
+- A modular AI provider integration layer.
+- Retrieval-Augmented Generation for document intelligence when appropriate.
+
+File processing:
+- openpyxl.
+- python-docx.
+- PyMuPDF.
+- python-pptx.
+- Appropriate CSV and PDF processing libraries.
+
+Quality:
+- Pytest.
+- Frontend testing tools.
+- Integration tests.
+- API tests.
+- Type checking and linting.
+
+Infrastructure:
+- Docker and Docker Compose where appropriate.
+- Environment variables.
+- .env.example.
+- Production-ready configuration.
+- Structured logging.
+
+You may adjust the architecture when a better technical decision is justified. Document important deviations.
+
+Do not introduce unnecessary dependencies.
+
+---
+
+# 5. APPLICATION STRUCTURE
+
+Build the following major application sections.
+
+## A. Marketing Website
+
+Create a professional public-facing website.
+
+Pages:
+- Home.
+- Product Features.
+- Solutions.
+- About BAYYINAH.
+- Security and Privacy.
+- Contact.
+- Sign In.
+- Create Account.
+
+The homepage must clearly explain the product and demonstrate its capabilities.
+
+Include:
+- Hero section.
+- Product preview.
+- Feature sections.
+- Example use cases.
+- How it works.
+- Security messaging.
+- Calls to action.
+- Professional footer.
+
+Do not use fake customer testimonials, fabricated company logos, or invented usage statistics.
+
+## B. Authentication
+
+Implement:
+
+- User registration.
+- Login.
+- Logout.
+- Secure password hashing.
+- Password reset workflow.
+- Email verification architecture.
+- Session or token management.
+- Protected routes.
+- Account settings.
+- Profile management.
+
+Do not store passwords in plaintext.
+
+## C. Main Dashboard
+
+Create a professional dashboard containing:
+
+- Welcome section.
+- Recent workspaces.
+- Recent files.
+- Recent analyses.
+- Recent reports.
+- Usage overview.
+- Quick actions.
+- Activity history.
+- Create new analysis action.
+- Upload file action.
+
+Dashboard information must come from actual application data, not hardcoded fake metrics.
+
+Use empty states for new accounts.
+
+## D. Personal Workspaces
+
+Every user must have a personal workspace.
+
+Features:
+- Create projects.
+- Rename projects.
+- Delete projects safely.
+- Organize files.
+- Organize analyses.
+- Save questions and answers.
+- Save charts.
+- Save reports.
+- Search workspace content.
+- View activity history.
+
+## E. Team Workspaces
+
+Implement collaborative team workspaces.
+
+Features:
+- Create a team workspace.
+- Invite members.
+- Manage membership.
+- Assign roles.
+- Remove members.
+- View shared files.
+- Share analyses.
+- Collaborate on reports.
+
+Roles:
+
+Owner:
+- Full workspace control.
+
+Admin:
+- Manage members and workspace resources.
+
+Member:
+- Upload files, analyze data, and create reports according to permissions.
+
+Viewer:
+- Read permitted files and results without modifying them.
+
+Enforce permissions on the backend, not just the frontend.
+
+Users must never access files or records belonging to unauthorized users or workspaces.
+
+---
+
+# 6. FILE UPLOAD AND MANAGEMENT
+
+Support these file types:
+
+Data files:
+- CSV.
+- XLSX.
+- XLS.
+
+Documents:
+- PDF.
+- DOCX.
+
+Implement:
+
+- Drag and drop upload.
+- File selection.
+- Upload progress.
+- File validation.
+- File size limits.
+- File type validation.
+- Clear error messages.
+- File metadata.
+- File preview.
+- File deletion.
+- File organization.
+- Processing status.
+- Reprocessing where appropriate.
+
+Handle:
+- Empty files.
+- Corrupted files.
+- Invalid formats.
+- Missing values.
+- Large files.
+- Duplicate column names.
+- Encoding issues.
+- Multiple Excel sheets.
+
+Never execute uploaded files.
+
+Treat uploaded content as untrusted input.
+
+Store files securely and use access-controlled download mechanisms.
+
+---
+
+# 7. DATA INTELLIGENCE ENGINE
+
+This is one of the most important components.
+
+Build a real analytical engine using Python.
+
+Do not rely on an LLM to invent numerical results.
+
+The Python analytics engine must perform actual calculations.
+
+For uploaded spreadsheets, implement:
+
+## Data Profiling
+- Number of rows.
+- Number of columns.
+- Column names.
+- Data types.
+- Missing values.
+- Duplicate rows.
+- Unique values.
+- Basic distributions.
+- Date ranges.
+- Numeric ranges.
+
+## Statistical Analysis
+- Mean.
+- Median.
+- Mode.
+- Standard deviation.
+- Minimum.
+- Maximum.
+- Percentiles.
+- Correlation.
+- Frequency distributions.
+
+## Data Quality
+- Missing-value detection.
+- Duplicate detection.
+- Invalid data types.
+- Suspicious values.
+- Inconsistent formatting.
+- Outlier detection.
+- Data quality summary.
+
+## Data Exploration
+- Grouping.
+- Filtering.
+- Sorting.
+- Aggregations.
+- Pivot-style summaries.
+- Category comparisons.
+- Time-based analysis.
+
+## Advanced Analytics
+- Trend analysis.
+- Anomaly detection.
+- Forecasting where suitable.
+- Regression where appropriate.
+- Clustering where meaningful.
+
+Do not run forecasting or machine learning models when the dataset is insufficient or unsuitable.
+
+Explain limitations and assumptions.
+
+Every numerical result displayed to the user must be traceable to an actual computation.
+
+---
+
+# 8. AI DATA ANALYST
+
+Create an intelligent assistant that can understand uploaded datasets.
+
+Users must be able to ask natural-language questions in Arabic and English.
+
+Example questions:
+
+- What are the most important patterns in this dataset?
+- Which category has the highest revenue?
+- Show me monthly trends.
+- Are there any unusual values?
+- What is the average value for each department?
+- Summarize the main findings.
+- What should I investigate further?
+- ما أعلى فئة من حيث الإيرادات؟
+- هل توجد قيم غير طبيعية؟
+- أعطني ملخصًا لأهم النتائج.
+- قارن الأداء بين الأقسام.
+
+The AI assistant must:
+
+1. Understand the dataset structure.
+2. Identify relevant columns.
+3. Generate a safe analytical plan.
+4. Execute calculations using the Python analytics engine.
+5. Return the actual results.
+6. Explain the findings in understandable language.
+7. Include relevant tables and charts.
+8. Show the calculation basis when useful.
+9. Clearly communicate uncertainty.
+10. Avoid fabricating data or conclusions.
+
+Use a modular AI provider architecture.
+
+Support configurable providers such as OpenAI, Anthropic, or other compatible providers when credentials are available.
+
+Do not hardcode API keys.
+
+Do not pretend AI integration works when no provider is configured.
+
+Provide a useful fallback experience for non-AI analytical operations.
+
+---
+
+# 9. DOCUMENT INTELLIGENCE
+
+Implement an intelligent document analysis system.
+
+Supported documents:
+- PDF.
+- DOCX.
+
+Capabilities:
+
+- Extract document text.
+- Extract document metadata.
+- Preserve page references where possible.
+- Split documents into appropriate chunks.
+- Index document content.
+- Retrieve relevant passages.
+- Summarize documents.
+- Answer questions about documents.
+- Compare documents.
+- Extract important entities and dates.
+- Identify key sections.
+- Generate structured summaries.
+
+Implement Retrieval-Augmented Generation when appropriate.
+
+For every document-based answer:
+
+- Provide supporting source references.
+- Include page numbers when available.
+- Distinguish extracted facts from AI-generated interpretations.
+- State when information cannot be found in the document.
+
+Never fabricate quotations or page references.
+
+Support Arabic and English documents as far as the selected extraction tools permit.
+
+---
+
+# 10. VISUAL ANALYTICS AND CHARTS
+
+Create a professional visualization experience.
+
+Support:
+- Bar charts.
+- Line charts.
+- Pie charts.
+- Area charts.
+- Scatter plots.
+- Histograms.
+- Correlation visualizations.
+- Trend visualizations.
+
+Allow users to:
+
+- Select chart types.
+- Choose columns.
+- Apply filters.
+- Change grouping.
+- View chart data.
+- Save visualizations.
+- Export visualizations.
+- Add charts to reports.
+
+Charts must be generated from actual dataset values.
+
+Provide appropriate labels and formatting for Arabic and English.
+
+---
+
+# 11. REPORT GENERATION
+
+Allow users to create professional reports based on actual analysis results.
+
+Generate real downloadable files.
+
+Required formats:
+
+## PDF
+- Professional formatting.
+- Tables.
+- Charts.
+- Executive summary.
+- Findings.
+- Methodology.
+- Limitations.
+- Source information.
+
+## Word (DOCX)
+- Editable document.
+- Professional headings.
+- Tables.
+- Charts where appropriate.
+- Structured sections.
+- Arabic and English support.
+
+## PowerPoint (PPTX)
+- Professional slide design.
+- Executive summary.
+- Key findings.
+- Important charts.
+- Recommendations.
+- Data sources.
+- Limitations.
+
+Users must be able to select:
+- Report language.
+- Report title.
+- Report style.
+- Included sections.
+- Relevant charts.
+- Relevant analysis results.
+
+The generated files must contain real application data.
+
+Do not generate placeholder reports and claim they contain completed analysis.
+
+---
+
+# 12. SEARCH AND HISTORY
+
+Implement:
+
+- Global search where appropriate.
+- Search across files.
+- Search across workspaces.
+- Search saved analyses.
+- Search reports.
+- Recent activity.
+- Analysis history.
+- Document conversation history.
+
+Ensure users can return to previous work.
+
+---
+
+# 13. SECURITY AND PRIVACY
+
+Treat security as a core product requirement.
+
+Implement:
+
+- Secure authentication.
+- Password hashing.
+- Backend authorization.
+- Workspace isolation.
+- Input validation.
+- File validation.
+- Secure file storage.
+- Safe file download.
+- API rate limiting where appropriate.
+- CORS configuration.
+- Protection against common web vulnerabilities.
+- Safe error handling.
+- Environment-based secrets.
+- Audit logging for sensitive actions.
+- Data deletion workflows.
+
+Never expose:
+- API keys.
+- Passwords.
+- Private files.
+- Internal secrets.
+- Unauthorized workspace information.
+
+Do not upload user data to external AI providers without making the integration configurable and clearly documenting the data flow.
+
+Use synthetic sample data for demonstrations.
+
+Never use real government, ministry, university, or private organizational data as demo content.
+
+---
+
+# 14. DATABASE DESIGN
+
+Design a normalized database schema covering:
+
+- Users.
+- User profiles.
+- Sessions or authentication records.
+- Workspaces.
+- Workspace memberships.
+- Roles and permissions.
+- Projects.
+- Uploaded files.
+- File metadata.
+- File processing jobs.
+- Datasets.
+- Analyses.
+- Analysis results.
+- AI conversations.
+- Conversation messages.
+- Document indexes.
+- Saved charts.
+- Reports.
+- Export jobs.
+- Activity logs.
+
+Use foreign keys, indexes, constraints, and migrations.
+
+Design for maintainability and future growth.
+
+---
+
+# 15. USER EXPERIENCE
+
+Create an intuitive experience.
+
+Users should not need technical knowledge to use the platform.
+
+Implement:
+
+- Clear navigation.
+- Helpful onboarding.
+- Contextual guidance.
+- Loading states.
+- Empty states.
+- Error states.
+- Success feedback.
+- Confirmation dialogs for destructive actions.
+- Accessible forms.
+- Consistent buttons and controls.
+- Responsive tables.
+- Useful tooltips.
+
+Every visible button must perform its intended action.
+
+Do not create decorative controls that do nothing.
+
+---
+
+# 16. DEMO EXPERIENCE
+
+Provide synthetic sample datasets so users can explore BAYYINAH immediately.
+
+Include realistic examples such as:
+
+- Sales dataset.
+- Financial dataset.
+- Customer dataset.
+- Operations dataset.
+- Employee dataset.
+
+Create a demo document for document intelligence.
+
+Clearly label sample content as demonstration data.
+
+The demo must demonstrate genuine analysis, not prewritten fake AI answers.
+
+---
+
+# 17. TESTING AND QUALITY ASSURANCE
+
+Testing is mandatory.
+
+Implement tests for:
+
+Authentication:
+- Registration.
+- Login.
+- Invalid credentials.
+- Protected routes.
+
+Workspace:
+- Personal workspace isolation.
+- Team workspace permissions.
+- Member management.
+
+Files:
+- Upload.
+- Validation.
+- Parsing.
+- Invalid file handling.
+- Secure access.
+
+Analytics:
+- Statistical calculations.
+- Missing values.
+- Duplicate detection.
+- Grouping.
+- Filtering.
+- Anomaly detection.
+
+AI:
+- Provider configuration.
+- Error handling.
+- Analytical result grounding.
+- Unsupported questions.
+
+Documents:
+- Text extraction.
+- Page references.
+- Retrieval.
+- Source-grounded answers.
+
+Exports:
+- PDF generation.
+- DOCX generation.
+- PPTX generation.
+- File integrity.
+
+Frontend:
+- Navigation.
+- Forms.
+- Responsive layouts.
+- Arabic RTL.
+- English LTR.
+- Theme switching.
+
+Fix failures before declaring milestones complete.
+
+Do not report tests as passed unless they were actually executed.
+
+---
+
+# 18. DEVELOPMENT MILESTONES
+
+Follow this implementation sequence.
+
+Milestone 1 — Foundation:
+- Project setup.
+- Architecture.
+- Database.
+- Authentication.
+- Brand identity.
+- UI system.
+- Language and theme support.
+
+Milestone 2 — Core Application:
+- Dashboard.
+- Personal workspaces.
+- Team workspaces.
+- Membership and permissions.
+- File management.
+
+Milestone 3 — Data Intelligence:
+- File parsing.
+- Data profiling.
+- Data quality.
+- Statistical engine.
+- Data exploration.
+
+Milestone 4 — AI Data Analyst:
+- AI provider architecture.
+- Natural-language questions.
+- Analytical execution.
+- Result explanations.
+- Charts.
+
+Milestone 5 — Document Intelligence:
+- PDF and DOCX processing.
+- Retrieval.
+- Document questions.
+- Summaries.
+- Source references.
+
+Milestone 6 — Reporting:
+- PDF exports.
+- DOCX exports.
+- PPTX exports.
+- Report customization.
+
+Milestone 7 — Security and Refinement:
+- Security review.
+- Authorization review.
+- Error handling.
+- Performance improvements.
+- Accessibility.
+- Responsive refinement.
+
+Milestone 8 — Testing and Deployment:
+- Full test execution.
+- Bug fixing.
+- Documentation.
+- Deployment preparation.
+- Final verification.
+
+Do not skip a milestone simply to finish faster.
+
+You may work on independent tasks in parallel when safe.
+
+---
+
+# 19. DEPLOYMENT AND DELIVERY
+
+Prepare the complete application for deployment.
+
+Provide:
+
+- A working development environment.
+- Production build configuration.
+- Docker configuration where appropriate.
+- Database migration instructions.
+- Environment variable documentation.
+- .env.example.
+- README.md.
+- API documentation.
+- Architecture documentation.
+- Local setup instructions.
+- Testing instructions.
+- Deployment instructions.
+- Known limitations.
+
+Separate development and production configurations.
+
+Do not expose private environment variables.
+
+Do not claim a live deployment exists unless it has actually been deployed and verified.
+
+If external credentials or paid services are unavailable, finish everything possible and provide precise setup instructions for the remaining integrations.
+
+---
+
+# 20. CODE QUALITY AND OWNERSHIP
+
+The code must be understandable, structured, and maintainable.
+
+Requirements:
+
+- Clear folder structure.
+- Meaningful names.
+- Reusable components.
+- Separation of concerns.
+- Modular backend services.
+- Proper API contracts.
+- Typed frontend code.
+- Backend validation.
+- Error handling.
+- Documentation for complex logic.
+- No unnecessary duplication.
+- No hardcoded secrets.
+- No unexplained mock implementations.
+
+Avoid giant files containing the entire application.
+
+Do not sacrifice maintainability for speed.
+
+The project must be suitable for further development in Visual Studio Code.
+
+---
+
+# 21. FINAL ACCEPTANCE CRITERIA
+
+The project is not complete just because the interface looks good.
+
+Before declaring completion, verify all of the following:
+
+[ ] BAYYINAH branding is consistently implemented.
+
+[ ] Arabic and English work correctly.
+
+[ ] RTL and LTR layouts are correct.
+
+[ ] Dark, light, and system themes work.
+
+[ ] Registration and login work.
+
+[ ] Personal workspaces work.
+
+[ ] Team workspaces and permissions work.
+
+[ ] Excel and CSV uploads work.
+
+[ ] Actual numerical analysis works.
+
+[ ] Data quality analysis works.
+
+[ ] Charts display actual results.
+
+[ ] AI data questions work when a provider is configured.
+
+[ ] PDF and DOCX document processing work.
+
+[ ] Document answers include grounded sources.
+
+[ ] PDF exports work.
+
+[ ] Word exports work.
+
+[ ] PowerPoint exports work.
+
+[ ] Files are protected by authorization.
+
+[ ] Automated tests have been executed.
+
+[ ] Critical failures have been fixed.
+
+[ ] README and setup documentation are complete.
+
+[ ] The application has been prepared for deployment.
+
+[ ] Remaining limitations are documented honestly.
+
+---
+
+# 22. FINAL INSTRUCTIONS
+
+Start by inspecting the available development environment and selecting the best supported autonomous cloud execution workflow.
+
+Create the project plan, initialize the application, and begin implementation.
+
+Do not respond with only a plan.
+
+Do not stop after the first milestone.
+
+Do not ask me to approve every design or coding decision.
+
+Use professional engineering judgment and continue through all independent implementation tasks.
+
+Keep the application functional throughout development.
+
+Prioritize correctness, security, maintainability, and real functionality over superficial visual completion.
+
+If something cannot be implemented because of an external limitation, document it and continue with everything else.
+
+At the end, provide a detailed final report explaining:
+
+1. What has actually been built.
+2. Which features are fully functional.
+3. Which integrations require credentials.
+4. Which automated tests passed and failed.
+5. Any known limitations.
+6. How to run the application locally in VS Code.
+7. How to deploy the application.
+8. Where the complete source code is located.
+
+**Your objective is to independently deliver the most complete, functional, secure, and professionally engineered version of BAYYINAH that the available environment and approved resources allow.**
+
+Begin now. Plan, build, test, debug, refine, and continue until the agreed completion criteria are satisfied.

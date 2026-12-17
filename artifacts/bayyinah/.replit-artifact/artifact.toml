@@ -1,0 +1,33 @@
+kind = "web"
+previewPath = "/"
+title = "BAYYINAH | بَيّنة"
+description = "Autonomous Full-Stack AI Data & Document Intelligence Platform supporting bilingual Arabic (RTL) and English (LTR) workspaces, real statistical data analysis, document intelligence with source citations, interactive charts, and downloadable PDF/DOCX/PPTX reports."
+version = "1.0.0"
+id = "artifacts/bayyinah"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23224
+
+[services.development]
+run = "pnpm --filter @workspace/bayyinah run dev"
+
+[services.production]
+[services.production.build]
+args = [ "pnpm", "--filter", "@workspace/bayyinah", "run", "build" ]
+
+[services.production.build.env]
+PORT = "23224"
+BASE_PATH = "/"
+serve = "static"
+publicDir = "artifacts/bayyinah/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23224"
+BASE_PATH = "/"
